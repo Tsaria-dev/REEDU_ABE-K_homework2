@@ -1,0 +1,24 @@
+.intro {
+  text-align: center;
+}
+.cvOwnerName {
+  text-align: center;
+  font-weight: bold;
+  font-size: larger;
+  padding-top: 1px;
+  padding-bottom: 20px;
+}
+.leftPadding30 {
+  padding-left: 30px;
+}
+.standardTab {
+  background-color: aqua;
+  margin-bottom: 20px;
+}
+.yellowBG {
+  background-color: yellow;
+}
+body {
+  background-color: rgb(223, 221, 221);
+  padding: 20px 20px 20px 20px;
+}
